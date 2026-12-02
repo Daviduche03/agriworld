@@ -1,0 +1,36 @@
+# models / weights - never push
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.npz
+**/weights/
+firmware/fw/
+firmware/device/weights/
+
+# data - large datasets, images
+data/images/
+data/modal_pull/
+data/*.json
+!data/dataset_summary.json
+!data/manifest.json
+data/*.jsonl
+results/gen100k_final/
+results/maize_feats/
+results/*.pt
+results/*.npz
+results/*.jsonl
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
